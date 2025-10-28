@@ -1,5 +1,5 @@
 # appdev
 My first Repository
-1. First item
-2. Second item
-3. Third item
+1. First Series
+2. Second Series
+3. Third Series
